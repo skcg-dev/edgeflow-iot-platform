@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package sensor;
+
+// Simplified device registration message
+message Device {
+    string device_id = 1;
+    string name = 2;
+    string type = 3;
+}
+
+// Simplified sensor reading message
+message SensorReading {
+    string device_id = 1;
+    int64 timestamp_ms = 2;
+    float value = 3;
+    string unit = 4;
+}
